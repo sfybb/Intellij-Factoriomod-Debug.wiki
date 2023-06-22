@@ -6,7 +6,7 @@ While this plugin does not require any source code in your project in order to e
 After that you can [install](https://www.jetbrains.com/help/idea/managing-plugins.html#install_plugin_from_disk) the NodeJSArgs version of this plugin from the `.zip` File.
 
 ## Step 1: A run configuration
-Now it is time to [create and configure a run configuration](#Configuring-a-run-debug-configuration) for Factorio.
+Now it is time to [create and configure a run configuration](Configuring-a-run-debug-configuration) for Factorio.
 
 It should be mentioned that the FMTK directory only requires a `package.json` file where the top-level property `main` references the JavaScript file you want to execute. This file can be anywhere on your system but must be relative to the `package.json`.
 
