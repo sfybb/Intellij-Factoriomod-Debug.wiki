@@ -19,7 +19,7 @@ The only thing left to do is to start the Factorio debugging session. If you hav
 
 After you have successfully started the Factorio debug session you should see a toolbar at the bottom that looks similar to this:
 ![Factorio debug session toolbar showing a single line with the launch command sent to FMTK](https://github.com/sfybb/Intellij-Factoriomod-Debug/assets/129160899/fbf1c613-31b2-41f6-8b45-559815041aa9)
-Now NodJs is waiting on you to connect your debugger of choice and resume FMTK.
+Now NodJs is waiting on you to connect your debugger of choice. Be aware that as soon as your debugger connects NodeJs will resume FMTK.
 
 
 
