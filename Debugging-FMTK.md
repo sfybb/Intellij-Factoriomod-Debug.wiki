@@ -21,5 +21,7 @@ After you have successfully started the Factorio debug session you should see a 
 ![Factorio debug session toolbar showing a single line with the launch command sent to FMTK](https://github.com/sfybb/Intellij-Factoriomod-Debug/assets/129160899/fbf1c613-31b2-41f6-8b45-559815041aa9)
 Now NodJs is waiting on you to connect your debugger of choice. Be aware that as soon as your debugger connects NodeJs will resume FMTK.
 
+Note: Currently there exists a bug with parsing paths on windows - the error popup in the lower right corner can safety be ignored
+
 
 
